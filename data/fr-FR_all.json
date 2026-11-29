@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-11-28 08:19:06",
-    "Total": 1676,
+    "LastUpdate": "2026-11-29 07:51:41",
+    "Total": 1677,
     "Language": "fr-FR",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261128",
+            "fullstartdate": "202611282300",
+            "enddate": "20261129",
+            "url": "/th?id=OHR.SommaroyBridge_FR-FR5240113681_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.SommaroyBridge_FR-FR5240113681",
+            "copyright": "Pont de Sommarøy vue du ciel, Tromso, Norvège (© Roberto Moiola/Sysaworld/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Sommar%C3%B8y+Norv%C3%A8ge&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
+            "title": "Effleurant la mer",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_SommaroyBridge%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "71175ffa330f16cdebfcbebe39be15f8",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261127",
             "fullstartdate": "202611272300",
