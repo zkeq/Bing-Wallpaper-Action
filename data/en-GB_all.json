@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-11-29 07:51:33",
-    "Total": 1673,
+    "LastUpdate": "2026-11-30 08:53:42",
+    "Total": 1674,
     "Language": "en-GB",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261130",
+            "fullstartdate": "202611300000",
+            "enddate": "20261201",
+            "url": "/th?id=OHR.QuiraingSkye_EN-GB0968932187_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.QuiraingSkye_EN-GB0968932187",
+            "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0000%22",
+            "title": "Skye's sliding landscape",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_QuiraingSkye%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "09ac052557a197c394d16cca3509fe8c",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261129",
             "fullstartdate": "202611290000",
