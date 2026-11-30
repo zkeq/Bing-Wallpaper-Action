@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-11-29 07:51:26",
-    "Total": 1677,
+    "LastUpdate": "2026-11-30 08:53:35",
+    "Total": 1678,
     "Language": "de-DE",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261129",
+            "fullstartdate": "202611292300",
+            "enddate": "20261130",
+            "url": "/th?id=OHR.QuiraingSkye_DE-DE2362722760_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.QuiraingSkye_DE-DE2362722760",
+            "copyright": "Der Quiraing, Trotternish, Isle of Skye, Schottland (© Matt Anderson Photography/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Sankt-Andreas-Tag&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
+            "title": "Landschaft in Bewegung",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261129_QuiraingSkye%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "600333b71334d2efad913d60bda0fd5b",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261128",
             "fullstartdate": "202611282300",
