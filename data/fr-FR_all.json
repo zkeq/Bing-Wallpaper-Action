@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-11-29 07:51:41",
-    "Total": 1677,
+    "LastUpdate": "2026-11-30 08:53:50",
+    "Total": 1678,
     "Language": "fr-FR",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261129",
+            "fullstartdate": "202611292300",
+            "enddate": "20261130",
+            "url": "/th?id=OHR.QuiraingSkye_FR-FR9667514460_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.QuiraingSkye_FR-FR9667514460",
+            "copyright": "Le Quiraing, Trotternish, Île de Skye, Écosse (© Matt Anderson Photography/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Le+Quiraing%2c+%C3%8Ele+de+Skye&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
+            "title": "Géologie en mouvement",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261129_QuiraingSkye%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "6bfdbc62972958822ef226bdd7dedab3",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261128",
             "fullstartdate": "202611282300",
