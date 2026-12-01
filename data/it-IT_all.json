@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-11-30 08:53:53",
-    "Total": 1678,
+    "LastUpdate": "2026-12-01 16:29:44",
+    "Total": 1679,
     "Language": "it-IT",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261130",
+            "fullstartdate": "202611302300",
+            "enddate": "20261201",
+            "url": "/th?id=OHR.EmperorAntarctica_IT-IT6418038587_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.EmperorAntarctica_IT-IT6418038587",
+            "copyright": "Pinguini Imperatore, Terra della Regina Maud, Antartide (© Stefan Christmann/Nature Picture Library)",
+            "copyrightlink": "https://www.bing.com/search?q=Giornata+dell%E2%80%99Antartide&form=hpcapt",
+            "title": "La casa degli imperatori",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_EmperorAntarctica%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "1068c472e0546fa84127d3d4f18042bf",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261129",
             "fullstartdate": "202611292300",
