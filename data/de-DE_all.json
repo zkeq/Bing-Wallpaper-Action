@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-11-30 08:53:35",
-    "Total": 1678,
+    "LastUpdate": "2026-12-01 16:29:23",
+    "Total": 1679,
     "Language": "de-DE",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261130",
+            "fullstartdate": "202611302300",
+            "enddate": "20261201",
+            "url": "/th?id=OHR.EmperorAntarctica_DE-DE3841709810_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.EmperorAntarctica_DE-DE3841709810",
+            "copyright": "Kaiserpinguine, Königin-Maud-Land, Antarktis (© Stefan Christmann/Nature Picture Library)",
+            "copyrightlink": "https://www.bing.com/search?q=Antarktis-Tag&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
+            "title": "Kaiserliches Reich",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_EmperorAntarctica%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "007c1a02ff4cb6b293bd5d58adbce63b",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261129",
             "fullstartdate": "202611292300",
