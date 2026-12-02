@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-01 16:29:10",
-    "Total": 1680,
+    "LastUpdate": "2026-12-02 21:55:14",
+    "Total": 1681,
     "Language": "zh-CN",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261202",
+            "fullstartdate": "202612021600",
+            "enddate": "20261203",
+            "url": "/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.FicasBenghalensis_ZH-CN3012138144",
+            "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+            "copyrightlink": "https://www.bing.com/search?q=%E4%BC%A6%E6%BB%95%E6%B3%A2%E5%B0%94%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
+            "title": "扎根历史",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_FicasBenghalensis%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "a1295e499dbda315bd06186e01760191",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261201",
             "fullstartdate": "202612011600",
