@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-01 16:29:39",
-    "Total": 1679,
+    "LastUpdate": "2026-12-02 21:55:42",
+    "Total": 1680,
     "Language": "fr-FR",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261201",
+            "fullstartdate": "202612012300",
+            "enddate": "20261202",
+            "url": "/th?id=OHR.ValettaSunrise_FR-FR3681826465_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.ValettaSunrise_FR-FR3681826465",
+            "copyright": "Cité historique de la Valette, Malte (© RudyBalasko/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=la+valette+malte&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
+            "title": "L'aube sur La Valette",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_ValettaSunrise%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "514ab4b02656062c5e8dcb7ddd2eeb45",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261130",
             "fullstartdate": "202611302300",
