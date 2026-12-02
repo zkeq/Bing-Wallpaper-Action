@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-01 16:29:23",
-    "Total": 1679,
+    "LastUpdate": "2026-12-02 21:55:26",
+    "Total": 1680,
     "Language": "de-DE",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261201",
+            "fullstartdate": "202612012300",
+            "enddate": "20261202",
+            "url": "/th?id=OHR.ValettaSunrise_DE-DE8288666758_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.ValettaSunrise_DE-DE8288666758",
+            "copyright": "Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Valletta%2c+Malta&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
+            "title": "Morgendämmerung über Valletta",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_ValettaSunrise%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "fb942fddb1fd198ef13af24c836cf663",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261130",
             "fullstartdate": "202611302300",
