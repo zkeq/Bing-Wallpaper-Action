@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-02 21:55:19",
-    "Total": 1681,
+    "LastUpdate": "2026-12-04 01:22:05",
+    "Total": 1682,
     "Language": "en-US",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261203",
+            "fullstartdate": "202612030800",
+            "enddate": "20261204",
+            "url": "/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.FicasBenghalensis_EN-US7128870149",
+            "copyright": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
+            "copyrightlink": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0800%22",
+            "title": "Rooted in history",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261203_FicasBenghalensis%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "124bbf1f32fca2f9cc8f5bf188f6885c",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261202",
             "fullstartdate": "202612020800",
