@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-04 01:22:13",
-    "Total": 1682,
+    "LastUpdate": "2026-12-05 08:16:27",
+    "Total": 1683,
     "Language": "de-DE",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261204",
+            "fullstartdate": "202612042300",
+            "enddate": "20261205",
+            "url": "/th?id=OHR.SanibelMangroves_DE-DE2071542938_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.SanibelMangroves_DE-DE2071542938",
+            "copyright": "Bowman’s Beach Mangrovenkanal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Bowmans+Beach+Mangrovenkanal%2c+Sanibel+Island%2c+Florida&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
+            "title": "Leben am Wasser",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261204_SanibelMangroves%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "814dbd56dbeaeb31736bf324c97078f9",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261203",
             "fullstartdate": "202612032300",
