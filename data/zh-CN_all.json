@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-05 08:16:15",
-    "Total": 1683,
+    "LastUpdate": "2026-12-06 08:00:09",
+    "Total": 1684,
     "Language": "zh-CN",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261205",
+            "fullstartdate": "202612051600",
+            "enddate": "20261206",
+            "url": "/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BlueDanube_ZH-CN4053999132",
+            "copyright": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=%E6%B8%94%E4%BA%BA%E5%A0%A1&form=hpcapt&mkt=zh-cn",
+            "title": "童话般的全景",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261205_BlueDanube%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "40fdc93d4c7b79727196ffd801781431",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261204",
             "fullstartdate": "202612041600",
