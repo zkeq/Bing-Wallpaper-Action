@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-05 08:16:23",
-    "Total": 1683,
+    "LastUpdate": "2026-12-06 08:00:17",
+    "Total": 1684,
     "Language": "ja-JP",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261205",
+            "fullstartdate": "202612051500",
+            "enddate": "20261206",
+            "url": "/th?id=OHR.BlueDanube_JA-JP8580928336_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BlueDanube_JA-JP8580928336",
+            "copyright": "ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=%E6%BC%81%E5%A4%AB%E3%81%AE%E7%A0%A6&form=hpcapt&filters=HpDate%3a%2220261205_1500%22",
+            "title": "おとぎ話のような絶景",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261205_BlueDanube%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "393cd3ca1422d535ea480676b789086d",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261204",
             "fullstartdate": "202612041500",
