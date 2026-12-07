@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-06 08:00:28",
-    "Total": 1680,
+    "LastUpdate": "2026-12-07 08:48:31",
+    "Total": 1681,
     "Language": "en-GB",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261207",
+            "fullstartdate": "202612070000",
+            "enddate": "20261208",
+            "url": "/th?id=OHR.BNPsunrise_EN-GB4709270627_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BNPsunrise_EN-GB4709270627",
+            "copyright": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate%3a%2220261207_0000%22",
+            "title": "Beauty in Banff",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_BNPsunrise%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "5ba3a56ba2632c98d2c30c5c8e56c2c9",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261206",
             "fullstartdate": "202612060000",
