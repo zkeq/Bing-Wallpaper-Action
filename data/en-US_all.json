@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-06 08:00:13",
-    "Total": 1685,
+    "LastUpdate": "2026-12-07 08:48:16",
+    "Total": 1686,
     "Language": "en-US",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261207",
+            "fullstartdate": "202612070800",
+            "enddate": "20261208",
+            "url": "/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.PearlHarborFlag_EN-US7679981157",
+            "copyright": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)",
+            "copyrightlink": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22",
+            "title": "A day of infamy",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_PearlHarborFlag%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "a852ced294e50f733f16d52b83f17868",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261206",
             "fullstartdate": "202612060800",
