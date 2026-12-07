@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-06 08:00:39",
-    "Total": 1684,
+    "LastUpdate": "2026-12-07 08:48:42",
+    "Total": 1685,
     "Language": "it-IT",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261206",
+            "fullstartdate": "202612062300",
+            "enddate": "20261207",
+            "url": "/th?id=OHR.BNPsunrise_IT-IT2933010710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BNPsunrise_IT-IT2933010710",
+            "copyright": "Lago Moraine, Parco Nazionale Banff, Canada (© sara_winter/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Lago+Moraine+Parco+Nazionale+Banff&form=hpcapt",
+            "title": "La bellezza di Banff",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261206_BNPsunrise%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "45d868a21739df12b547e8e1dde03e2b",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261205",
             "fullstartdate": "202612052300",
