@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-07 08:48:23",
-    "Total": 1685,
+    "LastUpdate": "2026-12-08 11:09:53",
+    "Total": 1686,
     "Language": "de-DE",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261207",
+            "fullstartdate": "202612072300",
+            "enddate": "20261208",
+            "url": "/th?id=OHR.LaplandTree_DE-DE5492760380_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.LaplandTree_DE-DE5492760380",
+            "copyright": "Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Nordlichter&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+            "title": "Tanz der Nordlichter",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "013f612bbdb200c544bec3ff57bc37d8",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261206",
             "fullstartdate": "202612062300",
