@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-07 08:48:16",
-    "Total": 1686,
+    "LastUpdate": "2026-12-08 11:09:45",
+    "Total": 1687,
     "Language": "en-US",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261208",
+            "fullstartdate": "202612080800",
+            "enddate": "20261209",
+            "url": "/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.LaplandTree_EN-US7910101091",
+            "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0800%22",
+            "title": "Dance of the Northern Lights",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261208_LaplandTree%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "04f5c5ae06ebe346340ee36b1e514d24",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261207",
             "fullstartdate": "202612070800",
