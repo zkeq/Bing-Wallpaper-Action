@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-07 08:48:11",
-    "Total": 1685,
+    "LastUpdate": "2026-12-08 11:09:41",
+    "Total": 1686,
     "Language": "zh-CN",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261207",
+            "fullstartdate": "202612071600",
+            "enddate": "20261208",
+            "url": "/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.LaplandTree_ZH-CN4766952241",
+            "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn",
+            "title": "北极光之舞",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "8722a766dc3c39714b053fc13cc04f04",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261206",
             "fullstartdate": "202612061600",
