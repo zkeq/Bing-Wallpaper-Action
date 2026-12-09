@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-08 11:10:00",
-    "Total": 1682,
+    "LastUpdate": "2026-12-09 11:52:59",
+    "Total": 1683,
     "Language": "en-GB",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261209",
+            "fullstartdate": "202612090000",
+            "enddate": "20261210",
+            "url": "/th?id=OHR.TempleApollo_EN-GB0738233131_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.TempleApollo_EN-GB0738233131",
+            "copyright": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Temple+of+Apollo+Antalya&form=hpcapt&filters=HpDate%3a%2220261209_0000%22",
+            "title": "The golden glow of history",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261209_TempleApollo%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "abb25cf130d5d0a5dc602eee3f331d2b",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261208",
             "fullstartdate": "202612080000",
