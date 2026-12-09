@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-08 11:10:08",
-    "Total": 1686,
+    "LastUpdate": "2026-12-09 11:53:07",
+    "Total": 1687,
     "Language": "fr-FR",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261208",
+            "fullstartdate": "202612082300",
+            "enddate": "20261209",
+            "url": "/th?id=OHR.TempleApollo_FR-FR8010902694_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.TempleApollo_FR-FR8010902694",
+            "copyright": "Temple d'Apollon à Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Temple+d%27Apollon+Antalya&form=hpcapt&filters=HpDate%3a%2220261208_2300%22",
+            "title": "Éclat doré de l’Histoire",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261208_TempleApollo%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "541e17015be782c7fc7e71367ff725b2",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261207",
             "fullstartdate": "202612072300",
