@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-08 11:09:49",
-    "Total": 1686,
+    "LastUpdate": "2026-12-09 11:52:48",
+    "Total": 1687,
     "Language": "ja-JP",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261208",
+            "fullstartdate": "202612081500",
+            "enddate": "20261209",
+            "url": "/th?id=OHR.TempleApollo_JA-JP1825412571_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.TempleApollo_JA-JP1825412571",
+            "copyright": "アポロン神殿、シデ、アンタルヤ、トルコ (© ozgurdonmaz/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=%E3%82%B7%E3%83%87+%E3%82%A2%E3%83%9D%E3%83%AD%E3%83%B3%E7%A5%9E%E6%AE%BF&form=hpcapt&filters=HpDate%3a%2220261208_1500%22",
+            "title": "黄金色に輝く古代遺跡",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261208_TempleApollo%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "22c5f867cce06331dbde602f844d9c01",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261207",
             "fullstartdate": "202612071500",
