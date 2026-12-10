@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-09 11:52:48",
-    "Total": 1687,
+    "LastUpdate": "2026-12-10 14:46:03",
+    "Total": 1688,
     "Language": "ja-JP",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261209",
+            "fullstartdate": "202612091500",
+            "enddate": "20261210",
+            "url": "/th?id=OHR.CheshireDeer_JA-JP8082534450_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.CheshireDeer_JA-JP8082534450",
+            "copyright": "夜明けのダマジカ、チェシャー州、イングランド (© Ben Hall/Nature Picture Library)",
+            "copyrightlink": "https://www.bing.com/search?q=%E3%83%80%E3%83%9E%E3%82%B8%E3%82%AB&form=hpcapt&filters=HpDate%3a%2220261209_1500%22",
+            "title": "森に漂う白い息",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261209_CheshireDeer%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "01d0d9de894a2aebeb826ac121b9348b",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261208",
             "fullstartdate": "202612081500",
