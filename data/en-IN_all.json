@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-10 14:46:18",
-    "Total": 1688,
+    "LastUpdate": "2026-12-11 15:37:08",
+    "Total": 1689,
     "Language": "en-IN",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261210",
+            "fullstartdate": "202612101830",
+            "enddate": "20261211",
+            "url": "/th?id=OHR.ChoptaTrek_EN-IN9978785543_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.ChoptaTrek_EN-IN9978785543",
+            "copyright": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand (© anand purohit/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261210_1830%22",
+            "title": "Celebrating nature's giants",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261210_ChoptaTrek%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "eeeac29e5dfe595cf41cf11771e61c8d",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261209",
             "fullstartdate": "202612091830",
