@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-11 15:36:56",
-    "Total": 1689,
+    "LastUpdate": "2026-12-12 15:00:07",
+    "Total": 1690,
     "Language": "de-DE",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261211",
+            "fullstartdate": "202612112300",
+            "enddate": "20261212",
+            "url": "/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314",
+            "copyright": "Weihnachtsstern (© egiadone/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Weihnachtsstern+Pflanze&form=hpcapt&filters=HpDate%3a%2220261211_2300%22",
+            "title": "Klassiker der Weihnachtszeit",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_PoinsettiaSparkle%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "c400d7a358a7ad2f8d25db4476290de3",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261210",
             "fullstartdate": "202612102300",
