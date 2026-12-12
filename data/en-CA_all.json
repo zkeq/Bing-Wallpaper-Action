@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-11 15:37:00",
-    "Total": 1689,
+    "LastUpdate": "2026-12-12 15:00:11",
+    "Total": 1690,
     "Language": "en-CA",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261212",
+            "fullstartdate": "202612120500",
+            "enddate": "20261213",
+            "url": "/th?id=OHR.PoinsettiaSparkle_EN-CA3231349347_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.PoinsettiaSparkle_EN-CA3231349347",
+            "copyright": "Poinsettia plant (© egiadone/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Poinsettia&form=hpcapt&filters=HpDate%3a%2220261212_0500%22",
+            "title": "Hailing a holiday favourite",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_PoinsettiaSparkle%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "a0ee8caa12e342534652617bb85797f6",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261211",
             "fullstartdate": "202612110500",
