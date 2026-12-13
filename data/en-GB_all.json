@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-12 15:00:15",
-    "Total": 1686,
+    "LastUpdate": "2026-12-13 13:45:18",
+    "Total": 1687,
     "Language": "en-GB",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261213",
+            "fullstartdate": "202612130000",
+            "enddate": "20261214",
+            "url": "/th?id=OHR.FourGait_EN-GB6155029168_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.FourGait_EN-GB6155029168",
+            "copyright": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0000%22",
+            "title": "Small but sturdy",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261213_FourGait%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "32c48c9161d43b84ff97ed48e51bbe53",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261212",
             "fullstartdate": "202612120000",
