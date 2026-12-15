@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-14 14:44:48",
-    "Total": 1693,
+    "LastUpdate": "2026-12-15 19:46:09",
+    "Total": 1694,
     "Language": "en-US",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261215",
+            "fullstartdate": "202612150800",
+            "enddate": "20261216",
+            "url": "/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BlackForest_EN-US3776423690",
+            "copyright": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0800%22",
+            "title": "Aglow in the Black Forest",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261215_BlackForest%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "5c296b63a858ccacadfd0fa3beb64e6d",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261214",
             "fullstartdate": "202612140800",
