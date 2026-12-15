@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-14 14:44:56",
-    "Total": 1692,
+    "LastUpdate": "2026-12-15 19:46:18",
+    "Total": 1693,
     "Language": "de-DE",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261214",
+            "fullstartdate": "202612142300",
+            "enddate": "20261215",
+            "url": "/th?id=OHR.BlackForest_DE-DE5127964828_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BlackForest_DE-DE5127964828",
+            "copyright": "Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Weihnachtsmarkt+Ravennaschlucht&form=hpcapt&filters=HpDate%3a%2220261214_2300%22",
+            "title": "Leuchten im Schwarzwald",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_BlackForest%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "074b4cd92ac8cf1b86025c72a0bb0454",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261213",
             "fullstartdate": "202612132300",
