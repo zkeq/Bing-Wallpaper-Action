@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-16 11:53:14",
-    "Total": 1694,
+    "LastUpdate": "2026-12-17 06:25:23",
+    "Total": 1695,
     "Language": "de-DE",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261216",
+            "fullstartdate": "202612162300",
+            "enddate": "20261217",
+            "url": "/th?id=OHR.TadamiLineTrain_DE-DE3355004954_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.TadamiLineTrain_DE-DE3355004954",
+            "copyright": "Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus)",
+            "copyrightlink": "https://www.bing.com/search?q=Tadami+Bahnlinie+Japan&form=hpcapt&filters=HpDate%3a%2220261216_2300%22",
+            "title": "Eine malerische Strecke",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_TadamiLineTrain%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "c988f7298e27c78ca2735768ea76b523",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261215",
             "fullstartdate": "202612152300",
