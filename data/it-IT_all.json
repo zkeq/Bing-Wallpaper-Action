@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-17 06:25:41",
-    "Total": 1695,
+    "LastUpdate": "2026-12-18 05:47:33",
+    "Total": 1696,
     "Language": "it-IT",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261217",
+            "fullstartdate": "202612172300",
+            "enddate": "20261218",
+            "url": "/th?id=OHR.PortoVenere_IT-IT5722217521_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.PortoVenere_IT-IT5722217521",
+            "copyright": "Porto Venere, La Spezia, Italia (© Sean Pavone/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italia&form=hpcapt",
+            "title": "Un mare di luci",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261217_PortoVenere%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "70d3b205fb37e2d48db3c0599c5ebff6",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261216",
             "fullstartdate": "202612162300",
