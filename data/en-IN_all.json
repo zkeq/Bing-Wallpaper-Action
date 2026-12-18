@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-17 06:25:34",
-    "Total": 1695,
+    "LastUpdate": "2026-12-18 05:47:25",
+    "Total": 1696,
     "Language": "en-IN",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261217",
+            "fullstartdate": "202612171830",
+            "enddate": "20261218",
+            "url": "/th?id=OHR.PortoVenere_EN-IN1826301450_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.PortoVenere_EN-IN1826301450",
+            "copyright": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261217_1830%22",
+            "title": "The glow of inspiration",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261217_PortoVenere%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "0aeb7d29b6de843cdb94f7c7f6e5302c",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261216",
             "fullstartdate": "202612161830",
