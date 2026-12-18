@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-17 06:25:16",
-    "Total": 1695,
+    "LastUpdate": "2026-12-18 05:47:05",
+    "Total": 1696,
     "Language": "en-US",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261217",
+            "fullstartdate": "202612170800",
+            "enddate": "20261218",
+            "url": "/th?id=OHR.TadamiLineTrain_EN-US7961115982_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.TadamiLineTrain_EN-US7961115982",
+            "copyright": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+            "copyrightlink": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
+            "title": "Taking the scenic route",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261217_TadamiLineTrain%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "1eeed3a5cb0fdb0e9b1736ce74970bd3",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261216",
             "fullstartdate": "202612160800",
