@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-19 05:38:47",
-    "Total": 1697,
+    "LastUpdate": "2026-12-20 05:31:07",
+    "Total": 1698,
     "Language": "fr-FR",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261219",
+            "fullstartdate": "202612192300",
+            "enddate": "20261220",
+            "url": "/th?id=OHR.Hamnoy_FR-FR3502044720_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.Hamnoy_FR-FR3502044720",
+            "copyright": "Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock)",
+            "copyrightlink": "https://www.bing.com/search?q=Hamnoy+%C3%AEles+Lofoten+Norv%C3%A8ge&form=hpcapt&filters=HpDate%3a%2220261219_2300%22",
+            "title": "De quoi réchauffer les nuits polaires",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Hamnoy%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "32f7b04c452c91828dfb0aad61496bd1",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261218",
             "fullstartdate": "202612182300",
