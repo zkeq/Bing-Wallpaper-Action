@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-20 05:30:43",
-    "Total": 1698,
+    "LastUpdate": "2026-12-21 06:04:42",
+    "Total": 1699,
     "Language": "en-US",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261220",
+            "fullstartdate": "202612200800",
+            "enddate": "20261221",
+            "url": "/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.Hamnoy_EN-US3177203529",
+            "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
+            "copyrightlink": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0800%22",
+            "title": "Warming up the polar night",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_Hamnoy%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "a71a13cf936c4862d966da34e66f1cb0",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261219",
             "fullstartdate": "202612190800",
