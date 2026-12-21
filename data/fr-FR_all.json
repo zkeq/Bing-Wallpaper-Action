@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-20 05:31:07",
-    "Total": 1698,
+    "LastUpdate": "2026-12-21 06:05:05",
+    "Total": 1699,
     "Language": "fr-FR",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261220",
+            "fullstartdate": "202612202300",
+            "enddate": "20261221",
+            "url": "/th?id=OHR.KunmingSolstice_FR-FR8827147750_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.KunmingSolstice_FR-FR8827147750",
+            "copyright": "Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine  (© bingdian/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=solstice+d%27hiver&form=hpcapt&filters=HpDate%3a%2220261220_2300%22",
+            "title": "Lumière dorée sous les arches",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_KunmingSolstice%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "5d987b119193f10a44063956e3bf4601",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261219",
             "fullstartdate": "202612192300",
