@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-20 05:30:47",
-    "Total": 1698,
+    "LastUpdate": "2026-12-21 06:04:45",
+    "Total": 1699,
     "Language": "ja-JP",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261220",
+            "fullstartdate": "202612201500",
+            "enddate": "20261221",
+            "url": "/th?id=OHR.KunmingSolstice_JA-JP6531087765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.KunmingSolstice_JA-JP6531087765",
+            "copyright": "北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=%E5%86%AC%E8%87%B3&form=hpcapt&filters=HpDate%3a%2220261220_1500%22",
+            "title": "冬至の夕日に輝く橋",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_KunmingSolstice%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "abc0937eeee304085e0a7d8ba3b00618",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261219",
             "fullstartdate": "202612191500",
