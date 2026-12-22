@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-21 06:04:53",
-    "Total": 1699,
+    "LastUpdate": "2026-12-22 06:57:19",
+    "Total": 1700,
     "Language": "en-CA",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261222",
+            "fullstartdate": "202612220500",
+            "enddate": "20261223",
+            "url": "/th?id=OHR.HolidayNeddick_EN-CA5142157903_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.HolidayNeddick_EN-CA5142157903",
+            "copyright": "Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0500%22",
+            "title": "A nub of holiday magic",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_HolidayNeddick%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "5da5b602f497a21d46cb4198d581ac4d",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261221",
             "fullstartdate": "202612210500",
