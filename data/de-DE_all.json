@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-21 06:04:49",
-    "Total": 1699,
+    "LastUpdate": "2026-12-22 06:57:15",
+    "Total": 1700,
     "Language": "de-DE",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261221",
+            "fullstartdate": "202612212300",
+            "enddate": "20261222",
+            "url": "/th?id=OHR.HolidayNeddick_DE-DE9346584589_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.HolidayNeddick_DE-DE9346584589",
+            "copyright": "Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Nubble+Leuchtturm+Maine&form=hpcapt&filters=HpDate%3a%2220261221_2300%22",
+            "title": "Licht im Dunkel",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_HolidayNeddick%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "97179572fc96893846918d49aaf6c5a1",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261220",
             "fullstartdate": "202612202300",
