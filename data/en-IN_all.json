@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-22 06:57:27",
-    "Total": 1700,
+    "LastUpdate": "2026-12-23 06:25:22",
+    "Total": 1701,
     "Language": "en-IN",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261222",
+            "fullstartdate": "202612221830",
+            "enddate": "20261223",
+            "url": "/th?id=OHR.EdinburghHoliday_EN-IN4327068037_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.EdinburghHoliday_EN-IN4327068037",
+            "copyright": "The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261222_1830%22",
+            "title": "Wrapped in lights",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_EdinburghHoliday%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "023cf42a3527c584c69ecfc1fb0e5f28",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261221",
             "fullstartdate": "202612211830",
