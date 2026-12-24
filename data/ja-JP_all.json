@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-23 06:25:05",
-    "Total": 1701,
+    "LastUpdate": "2026-12-24 06:35:36",
+    "Total": 1702,
     "Language": "ja-JP",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261223",
+            "fullstartdate": "202612231500",
+            "enddate": "20261224",
+            "url": "/th?id=OHR.SantaStockings_JA-JP7101901944_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.SantaStockings_JA-JP7101901944",
+            "copyright": "ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%96&form=hpcapt&filters=HpDate%3a%2220261223_1500%22",
+            "title": "クリスマスを待つ夜",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261223_SantaStockings%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "ed31cd0735260cb671a2823434d49788",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261222",
             "fullstartdate": "202612221500",
