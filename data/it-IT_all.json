@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-24 06:35:59",
-    "Total": 1702,
+    "LastUpdate": "2026-12-25 06:48:53",
+    "Total": 1703,
     "Language": "it-IT",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261224",
+            "fullstartdate": "202612242300",
+            "enddate": "20261225",
+            "url": "/th?id=OHR.LittleReindeer_IT-IT1546093310_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.LittleReindeer_IT-IT1546093310",
+            "copyright": "Una renna in Lapponia, Finlandia (© Oliver Borchert/Shutterstock)",
+            "copyrightlink": "https://www.bing.com/search?q=Natale&form=hpcapt",
+            "title": "Renne di Natale",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261224_LittleReindeer%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "8b96fdec1a06bd868831c452b462e86c",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261223",
             "fullstartdate": "202612232300",
