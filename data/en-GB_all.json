@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-25 06:48:41",
-    "Total": 1699,
+    "LastUpdate": "2026-12-26 06:29:52",
+    "Total": 1700,
     "Language": "en-GB",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261226",
+            "fullstartdate": "202612260000",
+            "enddate": "20261227",
+            "url": "/th?id=OHR.DerbyshireSnow_EN-GB3903921341_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.DerbyshireSnow_EN-GB3903921341",
+            "copyright": "Peak District National Park, Derbyshire (© Pete Rowbottom/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Boxing+Day&form=hpcapt&filters=HpDate%3a%2220261226_0000%22",
+            "title": "A breath of fresh air",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_DerbyshireSnow%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "6c69b1fee732fed4aa0f5f870334393a",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261225",
             "fullstartdate": "202612250000",
