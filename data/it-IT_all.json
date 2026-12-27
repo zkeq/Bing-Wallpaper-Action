@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-26 06:30:05",
-    "Total": 1704,
+    "LastUpdate": "2026-12-27 06:20:50",
+    "Total": 1705,
     "Language": "it-IT",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261226",
+            "fullstartdate": "202612262300",
+            "enddate": "20261227",
+            "url": "/th?id=OHR.GreenlandAurora_IT-IT2165522838_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.GreenlandAurora_IT-IT2165522838",
+            "copyright": "Aurora boreale su Ilulissat, Groenlandia (© nevereverro/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Ilulissat&form=hpcapt",
+            "title": "Dove nascono gli iceberg",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_GreenlandAurora%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "f227a79705a009d43b9b262d28fef6ae",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261225",
             "fullstartdate": "202612252300",
