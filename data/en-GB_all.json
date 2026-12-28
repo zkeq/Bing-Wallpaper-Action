@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-27 06:20:38",
-    "Total": 1701,
+    "LastUpdate": "2026-12-28 07:15:34",
+    "Total": 1702,
     "Language": "en-GB",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261228",
+            "fullstartdate": "202612280000",
+            "enddate": "20261229",
+            "url": "/th?id=OHR.GwaliorTemple_EN-GB9648954781_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.GwaliorTemple_EN-GB9648954781",
+            "copyright": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)",
+            "copyrightlink": "https://www.bing.com/search?q=Gwalior+fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261228_0000%22",
+            "title": "Carved in sandstone",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261228_GwaliorTemple%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "af8e6cc83afb7d8d3d17c530e1aa7f1e",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261227",
             "fullstartdate": "202612270000",
