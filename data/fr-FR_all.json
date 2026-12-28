@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-27 06:20:46",
-    "Total": 1705,
+    "LastUpdate": "2026-12-28 07:15:42",
+    "Total": 1706,
     "Language": "fr-FR",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261227",
+            "fullstartdate": "202612272300",
+            "enddate": "20261228",
+            "url": "/th?id=OHR.GwaliorTemple_FR-FR1004458056_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.GwaliorTemple_FR-FR1004458056",
+            "copyright": "Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock)",
+            "copyrightlink": "https://www.bing.com/search?q=Fort+de+Gwalior%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261227_2300%22",
+            "title": "Sculpté dans le grès",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261227_GwaliorTemple%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "111d84de094722c624e74a4fa0735671",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261226",
             "fullstartdate": "202612262300",
