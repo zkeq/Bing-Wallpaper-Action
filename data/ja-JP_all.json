@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-28 07:15:22",
-    "Total": 1706,
+    "LastUpdate": "2026-12-29 07:34:30",
+    "Total": 1707,
     "Language": "ja-JP",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261228",
+            "fullstartdate": "202612281500",
+            "enddate": "20261229",
+            "url": "/th?id=OHR.BoholHills_JA-JP3251130810_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BoholHills_JA-JP3251130810",
+            "copyright": "チョコレートヒルズ、ボホール島、フィリピン (© Maciej Rutkowski/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88%E3%83%92%E3%83%AB%E3%82%BA+%E3%83%9C%E3%83%9B%E3%83%BC%E3%83%AB%E5%B3%B6+%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3&form=hpcapt&filters=HpDate%3a%2220261228_1500%22",
+            "title": "緑に包まれたチョコレートヒルズ",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261228_BoholHills%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "f94ea6a010bd002e9b7b2de575830184",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261227",
             "fullstartdate": "202612271500",
