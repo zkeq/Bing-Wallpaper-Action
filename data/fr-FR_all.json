@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-28 07:15:42",
-    "Total": 1706,
+    "LastUpdate": "2026-12-29 07:34:50",
+    "Total": 1707,
     "Language": "fr-FR",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261228",
+            "fullstartdate": "202612282300",
+            "enddate": "20261229",
+            "url": "/th?id=OHR.BoholHills_FR-FR6013746648_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BoholHills_FR-FR6013746648",
+            "copyright": "Chocolate Hills de Bohol, Philippines (© Maciej Rutkowski/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=les+Chocolate+Hills+Philippines&form=hpcapt&filters=HpDate%3a%2220261228_2300%22",
+            "title": "Un nom savoureux",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261228_BoholHills%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "d05a81b13017ac942ecd0b56fb5e3f64",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261227",
             "fullstartdate": "202612272300",
