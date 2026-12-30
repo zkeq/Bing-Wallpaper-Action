@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-29 07:34:42",
-    "Total": 1703,
+    "LastUpdate": "2026-12-30 07:02:45",
+    "Total": 1704,
     "Language": "en-GB",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261230",
+            "fullstartdate": "202612300000",
+            "enddate": "20261231",
+            "url": "/th?id=OHR.CastleCalascio_EN-GB5823508267_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.CastleCalascio_EN-GB5823508267",
+            "copyright": "Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)",
+            "copyrightlink": "https://www.bing.com/search?q=Rocca+Calascio+castle%2c+L%27Aquila%2c+Abruzzo&form=hpcapt&filters=HpDate%3a%2220261230_0000%22",
+            "title": "A fortress in the sky",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_CastleCalascio%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "439c15fc309cc5e619cb625a45e879d6",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261229",
             "fullstartdate": "202612290000",
