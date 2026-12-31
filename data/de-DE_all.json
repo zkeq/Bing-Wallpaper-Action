@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-30 07:02:37",
-    "Total": 1708,
+    "LastUpdate": "2026-12-31 07:06:46",
+    "Total": 1709,
     "Language": "de-DE",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261230",
+            "fullstartdate": "202612302300",
+            "enddate": "20261231",
+            "url": "/th?id=OHR.LondonNYE_DE-DE7304061780_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.LondonNYE_DE-DE7304061780",
+            "copyright": "Big Ben um Mitternacht zu Silvester, London, England (© oversnap/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Silvester&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
+            "title": "Lebe wohl 2026!",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_LondonNYE%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "182add0d7219eadcdafd5e41d54bc501",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261229",
             "fullstartdate": "202612292300",
