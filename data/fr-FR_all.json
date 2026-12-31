@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-30 07:02:54",
-    "Total": 1708,
+    "LastUpdate": "2026-12-31 07:07:01",
+    "Total": 1709,
     "Language": "fr-FR",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261230",
+            "fullstartdate": "202612302300",
+            "enddate": "20261231",
+            "url": "/th?id=OHR.LondonNYE_FR-FR8145249590_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.LondonNYE_FR-FR8145249590",
+            "copyright": "Big Ben le soir du réveillon, Londres, Angleterre (© oversnap/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=R%C3%A9veillon+Saint-Sylvestre&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
+            "title": "Au revoir 2026, bon réveillon !",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_LondonNYE%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "8efcdb0a7e456442e8ecf76996089595",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261229",
             "fullstartdate": "202612292300",
