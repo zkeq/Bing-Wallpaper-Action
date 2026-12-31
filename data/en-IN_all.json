@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-30 07:02:50",
-    "Total": 1708,
+    "LastUpdate": "2026-12-31 07:06:57",
+    "Total": 1709,
     "Language": "en-IN",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261230",
+            "fullstartdate": "202612301830",
+            "enddate": "20261231",
+            "url": "/th?id=OHR.LondonNYE_EN-IN2867585790_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.LondonNYE_EN-IN2867585790",
+            "copyright": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261230_1830%22",
+            "title": "Goodbye 2026!",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_LondonNYE%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "196619b02ae3ecfbd4d00d3115e7fbd0",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261229",
             "fullstartdate": "202612291830",
