@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-30 07:02:33",
-    "Total": 1708,
+    "LastUpdate": "2026-12-31 07:06:42",
+    "Total": 1709,
     "Language": "ja-JP",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261230",
+            "fullstartdate": "202612301500",
+            "enddate": "20261231",
+            "url": "/th?id=OHR.LondonNYE_JA-JP4365105791_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.LondonNYE_JA-JP4365105791",
+            "copyright": "大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド (© oversnap/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=%E5%A4%A7%E6%99%A6%E6%97%A5&form=hpcapt&filters=HpDate%3a%2220261230_1500%22",
+            "title": "2026年、ありがとう！",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_LondonNYE%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "b3bddeeea0c8a6f8701692804e676725",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261229",
             "fullstartdate": "202612291500",
