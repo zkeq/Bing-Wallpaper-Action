@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-31 07:06:46",
-    "Total": 1709,
+    "LastUpdate": "2027-01-01 07:29:46",
+    "Total": 1710,
     "Language": "de-DE",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261231",
+            "fullstartdate": "202612312300",
+            "enddate": "20270101",
+            "url": "/th?id=OHR.TreeLions_DE-DE4915515039_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.TreeLions_DE-DE4915515039",
+            "copyright": "Löwen beim Ausruhen auf einem Baum, Serengeti-Nationalpark, Tansania (© Photoservice/Getty Images Plus)",
+            "copyrightlink": "https://www.bing.com/search?q=Neujahrstag&form=hpcapt&filters=HpDate%3a%2220261231_2300%22",
+            "title": "Ein ruhiger Start",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_TreeLions%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "7443fa916b66eebdde7d01fefc31bac1",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261230",
             "fullstartdate": "202612302300",
