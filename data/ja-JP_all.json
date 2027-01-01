@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-31 07:06:42",
-    "Total": 1709,
+    "LastUpdate": "2027-01-01 07:29:42",
+    "Total": 1710,
     "Language": "ja-JP",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261231",
+            "fullstartdate": "202612311500",
+            "enddate": "20270101",
+            "url": "/th?id=OHR.TreeLions_JA-JP8070279782_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.TreeLions_JA-JP8070279782",
+            "copyright": "木の上で休むライオンたち、セレンゲティ国立公園、タンザニア (© Photoservice/Getty Images Plus)",
+            "copyrightlink": "https://www.bing.com/search?q=%E5%85%83%E6%97%A5&form=hpcapt&filters=HpDate%3a%2220261231_1500%22",
+            "title": "新年はのんびりスタート",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_TreeLions%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "dccfc97008c455125f04066a3dd3c3df",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261230",
             "fullstartdate": "202612301500",
