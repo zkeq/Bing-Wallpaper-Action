@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-31 07:06:57",
-    "Total": 1709,
+    "LastUpdate": "2027-01-01 07:29:57",
+    "Total": 1710,
     "Language": "en-IN",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261231",
+            "fullstartdate": "202612311830",
+            "enddate": "20270101",
+            "url": "/th?id=OHR.TreeLions_EN-IN0702760887_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.TreeLions_EN-IN0702760887",
+            "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
+            "copyrightlink": "https://www.bing.com/search?q=New+Year%27s+Day&form=hpcapt&filters=HpDate%3a%2220261231_1830%22",
+            "title": "New Year naps",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_TreeLions%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "41071641a4c07a40b03ab733d8e1ae0d",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261230",
             "fullstartdate": "202612301830",
