@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2026-12-31 07:07:01",
-    "Total": 1709,
+    "LastUpdate": "2027-01-01 07:30:01",
+    "Total": 1710,
     "Language": "fr-FR",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20261231",
+            "fullstartdate": "202612312300",
+            "enddate": "20270101",
+            "url": "/th?id=OHR.TreeLions_FR-FR1396262380_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.TreeLions_FR-FR1396262380",
+            "copyright": "Lions au repos, parc national de Serengeti, Tanzanie (© Photoservice/Getty Images Plus)",
+            "copyrightlink": "https://www.bing.com/search?q=Jour+de+l%27an&form=hpcapt&filters=HpDate%3a%2220261231_2300%22",
+            "title": "Sieste bien méritée",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_TreeLions%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "b48e5c3305b55e7f5820c77bb8e841e7",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261230",
             "fullstartdate": "202612302300",
