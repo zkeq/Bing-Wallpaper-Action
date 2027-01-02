@@ -1,6 +1,23 @@
 {
     "images": [
         {
+            "startdate": "20270101",
+            "fullstartdate": "202701012300",
+            "enddate": "20270102",
+            "url": "/th?id=OHR.BlancMassif_DE-DE3857599008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BlancMassif_DE-DE3857599008",
+            "copyright": "Die Mont-Blanc-Gruppe spiegelt sich in den Lacs des Cheserys, Chamonix, Haute-Savoie, Frankreich (© Roberto Moiola/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=Mont-Blanc-Gruppe%2c+Frankreich&form=hpcapt&filters=HpDate%3a%2220270101_2300%22",
+            "title": "Glasklares Panorama",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_BlancMassif%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "22bfaa5ee17719c32effec1823215f7e",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
+        {
             "startdate": "20261231",
             "fullstartdate": "202612312300",
             "enddate": "20270101",
@@ -114,23 +131,6 @@
             "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261225_DerbyshireSnow%22&FORM=HPQUIZ",
             "wp": true,
             "hsh": "a59f23aa2678d59dc17e3e1beb170c91",
-            "drk": 1,
-            "top": 1,
-            "bot": 1,
-            "hs": []
-        },
-        {
-            "startdate": "20261224",
-            "fullstartdate": "202612242300",
-            "enddate": "20261225",
-            "url": "/th?id=OHR.LittleReindeer_DE-DE9024883201_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-            "urlbase": "/th?id=OHR.LittleReindeer_DE-DE9024883201",
-            "copyright": "Rentiere im Winter, Lappland, Finnland (© Oliver Borchert/Shutterstock)",
-            "copyrightlink": "https://www.bing.com/search?q=Weihnachtstag&form=hpcapt&filters=HpDate%3a%2220261224_2300%22",
-            "title": "Frohe Feiertage!",
-            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261224_LittleReindeer%22&FORM=HPQUIZ",
-            "wp": true,
-            "hsh": "506f5fbdf430b47b7a524e6fd4330e86",
             "drk": 1,
             "top": 1,
             "bot": 1,
