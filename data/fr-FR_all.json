@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2027-01-01 07:30:01",
-    "Total": 1710,
+    "LastUpdate": "2027-01-02 06:57:37",
+    "Total": 1711,
     "Language": "fr-FR",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20270101",
+            "fullstartdate": "202701012300",
+            "enddate": "20270102",
+            "url": "/th?id=OHR.BlancMassif_FR-FR9684756032_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BlancMassif_FR-FR9684756032",
+            "copyright": "Massif du Mont-Blanc et lacs des Cheserys, Chamonix, Haute Savoie (© Roberto Moiola/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=le+mont+blanc&form=hpcapt&filters=HpDate%3a%2220270101_2300%22",
+            "title": "En grande réflection",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_BlancMassif%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "5622a32ea9f912600dda43f476f7753c",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261231",
             "fullstartdate": "202612312300",
