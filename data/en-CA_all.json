@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2027-01-01 07:29:49",
-    "Total": 1710,
+    "LastUpdate": "2027-01-02 06:57:25",
+    "Total": 1711,
     "Language": "en-CA",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20270102",
+            "fullstartdate": "202701020500",
+            "enddate": "20270103",
+            "url": "/th?id=OHR.BlancMassif_EN-CA5685910463_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BlancMassif_EN-CA5685910463",
+            "copyright": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=mont+blanc+massif+france&form=hpcapt&filters=HpDate%3a%2220270102_0500%22",
+            "title": "Stand tall and reflect",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270102_BlancMassif%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "4675267d2df38b40ae8a9989aea29f57",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20270101",
             "fullstartdate": "202701010500",
