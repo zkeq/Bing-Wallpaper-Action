@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2027-01-01 07:29:33",
-    "Total": 1710,
+    "LastUpdate": "2027-01-02 06:57:08",
+    "Total": 1711,
     "Language": "zh-CN",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20270101",
+            "fullstartdate": "202701011600",
+            "enddate": "20270102",
+            "url": "/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BlancMassif_ZH-CN6091760978",
+            "copyright": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=%E6%B3%95%E5%9B%BD%E5%8B%83%E6%9C%97%E5%B3%B0%E5%B1%B1%E7%BE%A4&form=hpcapt&mkt=zh-cn",
+            "title": "群峰挺立，湖光映照",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_BlancMassif%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "ba6e8b7807923f5f3262785708108435",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261231",
             "fullstartdate": "202612311600",
