@@ -1,12 +1,29 @@
 {
-    "LastUpdate": "2027-01-01 07:30:05",
-    "Total": 1710,
+    "LastUpdate": "2027-01-02 06:57:40",
+    "Total": 1711,
     "Language": "it-IT",
     "message": "ok",
     "status": true,
     "success": true,
     "info": "https://raw.onmicrosoft.cn/Bing-Wallpaper-Action/main/data/info.json",
     "data": [
+        {
+            "startdate": "20270101",
+            "fullstartdate": "202701012300",
+            "enddate": "20270102",
+            "url": "/th?id=OHR.BlancMassif_IT-IT2347741312_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+            "urlbase": "/th?id=OHR.BlancMassif_IT-IT2347741312",
+            "copyright": "Massiccio del Monte Bianco riflesso nei Laghi di Chéserys, Chamonix, Alta Savoia, Francia (© Roberto Moiola/Getty Images)",
+            "copyrightlink": "https://www.bing.com/search?q=massiccio+del+monte+bianco+francia&form=hpcapt",
+            "title": "Bianca neve allo specchio",
+            "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_BlancMassif%22&FORM=HPQUIZ",
+            "wp": true,
+            "hsh": "6803441eaca4902acd4d772637b01fbc",
+            "drk": 1,
+            "top": 1,
+            "bot": 1,
+            "hs": []
+        },
         {
             "startdate": "20261231",
             "fullstartdate": "202612312300",
